@@ -1,99 +1,171 @@
-championship_name,track_id,name,month,week_end,mandatory,type,duration,start_time
-Formula 1 (V10 Gen 3),Imola_GP_2005,Gran Premio di San Marino,4,3,TRUE,laps,61,
-Formula 1 (V10 Gen 3),Circuit_de_Catalunya_GP,Gran Premio de España,5,1,TRUE,laps,65,
-Formula 1 (V10 Gen 3),Azure_Circuit_2021,Grand Prix de Monaco,5,3,TRUE,laps,90,
-Formula 1 (V10 Gen 3),Nurb_GP_2020,Grand Prix of Europe,5,4,TRUE,laps,59,
-Formula 1 (V10 Gen 3),Montreal_Modern,Grand Prix du Canada,6,1,TRUE,laps,69,
-Formula 1 (V10 Gen 3),Indianapolis_2001_RC,United States Grand Prix,6,3,TRUE,laps,77,
-Formula 1 (V10 Gen 3),Silverstone_2001,British Grand Prix,7,1,TRUE,laps,59,
-Formula 1 (V10 Gen 3),Hockenheim_GP,Großer Preis von Deutschland,7,3,TRUE,laps,66,
-Formula 1 (V10 Gen 3),Hungaroring_GP_2025,Magyar Nagydij,7,4,TRUE,laps,69,
-Formula 1 (V10 Gen 3),Monza_2005,Gran Premio d'Italia,9,1,TRUE,laps,52,
-Formula 1 (V10 Gen 3),Spa_Francorchamps_2005,Belgian Grand Prix,9,2,TRUE,laps,44,
-Formula 1 (V10 Gen 3),Interlagos_GP,Grande Prêmio do Brasil,9,4,TRUE,laps,70,
-Formula 1 (V10 Gen 3),Kansai_GP,Japanese Grand Prix,10,1,TRUE,laps,52,
-Formula 1 (V8 Gen 1),Imola_GP_2005,Gran Premio di San Marino,4,3,TRUE,laps,61,
-Formula 1 (V8 Gen 1),Nurb_GP_2020,Grand Prix of Europe,5,1,TRUE,laps,59,
-Formula 1 (V8 Gen 1),Circuit_de_Catalunya_GP,Gran Premio de España,5,2,TRUE,laps,65,
-Formula 1 (V8 Gen 1),Azure_Circuit_2021,Grand Prix de Monaco,5,4,TRUE,laps,90,
-Formula 1 (V8 Gen 1),Silverstone_2001,British Grand Prix,6,1,TRUE,laps,59,
-Formula 1 (V8 Gen 1),Montreal_Modern,Grand Prix du Canada,6,3,TRUE,laps,69,
-Formula 1 (V8 Gen 1),Indianapolis_2001_RC,United States Grand Prix,7,1,TRUE,laps,77,
-Formula 1 (V8 Gen 1),Hockenheim_GP,Grosser Preis von Deutschland,7,4,TRUE,laps,66,
-Formula 1 (V8 Gen 1),Hungaroring_GP_2025,Magyar Nagydíj,8,1,TRUE,laps,69,
-Formula 1 (V8 Gen 1),Monza_2005,Gran Premio d'Italia,9,1,TRUE,laps,52,
-Formula 1 (V8 Gen 1),Spa_Francorchamps_2005,Belgian Grand Prix,9,2,TRUE,laps,44,
-Formula 1 (V8 Gen 1),Kansai_GP,Japanese Grand Prix,10,1,TRUE,laps,52,
-Formula 1 (V8 Gen 1),Interlagos_GP,Grande Prêmio do Brasil,10,3,TRUE,laps,70,
-Formula 1 (V8 Gen 2),Circuit_de_Catalunya_GP,Gran Premio de España,4,3,TRUE,laps,65,
-Formula 1 (V8 Gen 2),Azure_Circuit_2021,Grand Prix de Monaco,5,4,TRUE,laps,90,
-Formula 1 (V8 Gen 2),Montreal_Modern,Grand Prix du Canada,6,1,TRUE,laps,69,
-Formula 1 (V8 Gen 2),Nurb_GP_2020,Großer Preis von Deutschland,6,3,TRUE,laps,59,
-Formula 1 (V8 Gen 2),Silverstone_2001,British Grand Prix,7,1,TRUE,laps,59,
-Formula 1 (V8 Gen 2),Hockenheim_GP,Grand Prix of Europe,7,3,TRUE,laps,66,
-Formula 1 (V8 Gen 2),Hungaroring_GP_2025,Magyar Nagydíj,8,1,TRUE,laps,69,
-Formula 1 (V8 Gen 2),Spa_Francorchamps_2020,Belgian Grand Prix,9,1,TRUE,laps,43,
-Formula 1 (V8 Gen 2),Monza_2020,Gran Premio d'Italia,9,2,TRUE,laps,52,
-Formula 1 (V8 Gen 2),Kansai_GP,Japanese Grand Prix,10,1,TRUE,laps,52,
-Formula 1 (V8 Gen 2),Interlagos_GP,Grande Prêmio do Brasil,11,1,TRUE,laps,70,
-Formula 1 (V8 Gen 3),Circuit_de_Catalunya_GP,Gran Premio de España,2,2,TRUE,laps,65,
-Formula 1 (V8 Gen 3),Azure_Circuit_2021,Grand Prix Automobile de Monaco,3,2,TRUE,laps,78,
-Formula 1 (V8 Gen 3),Montreal_Modern,Grand Prix du Canada,4,1,TRUE,laps,69,
-Formula 1 (V8 Gen 3),Silverstone_GP,British Grand Prix,5,1,TRUE,laps,51,
-Formula 1 (V8 Gen 3),Hockenheim_GP,Großer Preis von Deutschland,6,1,TRUE,laps,66,
-Formula 1 (V8 Gen 3),Hungaroring_GP_2025,Magyar Nagydíj,7,1,TRUE,laps,69,
-Formula 1 (V8 Gen 3),Spa_Francorchamps_2020,Grand Prix de Belgique,7,3,TRUE,laps,43,
-Formula 1 (V8 Gen 3),Monza_2020,Gran Premio d'Italia,8,1,TRUE,laps,52,
-Formula 1 (V8 Gen 3),Kansai_GP,Japan Grand Prix,8,3,TRUE,laps,52,
-Formula 1 (V8 Gen 3),Indianapolis_2022_RC,United States Grand Prix,9,1,TRUE,laps,77,
-Formula 1 (V8 Gen 3),Nurb_GP_2020,Großer Preis von Luxemburg,9,3,TRUE,laps,59,
-Formula 1 (V8 Gen 3),Spielberg_Modern,Großer Preis von Österreich,10,1,TRUE,laps,70,
-Formula 1 (V8 Gen 3),Interlagos_GP,Grande Prêmio do Brasil,10,3,TRUE,laps,70,
-Formula 1 (Hybrid Gen 1),Circuit_de_Catalunya_GP,Gran Premio de España,2,2,TRUE,laps,65,
-Formula 1 (Hybrid Gen 1),Azure_Circuit_2021,Grand Prix Automobile de Monaco,3,2,TRUE,laps,78,
-Formula 1 (Hybrid Gen 1),Montreal_Modern,Grand Prix du Canada,4,1,TRUE,laps,69,
-Formula 1 (Hybrid Gen 1),Spielberg_Modern,Großer Preis von Österreich,5,1,TRUE,laps,70,
-Formula 1 (Hybrid Gen 1),Silverstone_GP,British Grand Prix,6,1,TRUE,laps,51,
-Formula 1 (Hybrid Gen 1),Hungaroring_GP_2025,Magyar Nagydíj,7,1,TRUE,laps,69,
-Formula 1 (Hybrid Gen 1),Hockenheim_GP,Großer Preis von Deutschland,7,3,TRUE,laps,66,
-Formula 1 (Hybrid Gen 1),Spa_Francorchamps_2020,Grand Prix de Belgique,8,1,TRUE,laps,43,
-Formula 1 (Hybrid Gen 1),Monza_2020,Gran Premio d'Italia,8,3,TRUE,laps,52,
-Formula 1 (Hybrid Gen 1),Kansai_GP,Japan Grand Prix,9,1,TRUE,laps,52,
-Formula 1 (Hybrid Gen 1),Indianapolis_2022_RC,United States Grand Prix,9,3,TRUE,laps,77,
-Formula 1 (Hybrid Gen 1),Interlagos_GP,Grande Prêmio do Brasil,10,1,TRUE,laps,70,
-Formula 1 (Hybrid Gen 1),Nurb_GP_2020,Großer Preis von Luxemburg,10,3,TRUE,laps,59,
-Formula 1 (Hybrid Gen 2),Circuit_de_Catalunya_GP,Gran Premio de España,2,2,TRUE,laps,65,
-Formula 1 (Hybrid Gen 2),Azure_Circuit_2021,Grand Prix Automobile de Monaco,3,2,TRUE,laps,78,
-Formula 1 (Hybrid Gen 2),Montreal_Modern,Grand Prix du Canada,4,1,TRUE,laps,69,
-Formula 1 (Hybrid Gen 2),Spielberg_Modern,Großer Preis von Österreich,5,1,TRUE,laps,70,
-Formula 1 (Hybrid Gen 2),Silverstone_GP,British Grand Prix,6,1,TRUE,laps,51,
-Formula 1 (Hybrid Gen 2),Hockenheim_GP,Großer Preis von Deutschland,7,1,TRUE,laps,66,
-Formula 1 (Hybrid Gen 2),Hungaroring_GP_2025,Magyar Nagydíj,7,3,TRUE,laps,69,
-Formula 1 (Hybrid Gen 2),Spa_Francorchamps_2020,Grand Prix de Belgique,8,1,TRUE,laps,43,
-Formula 1 (Hybrid Gen 2),Monza_2020,Gran Premio d'Italia,8,3,TRUE,laps,52,
-Formula 1 (Hybrid Gen 2),Kansai_GP,Japan Grand Prix,9,1,TRUE,laps,52,
-Formula 1 (Hybrid Gen 2),Indianapolis_2022_RC,United States Grand Prix,9,3,TRUE,laps,77,
-Formula 1 (Hybrid Gen 2),Nurb_GP_2020,Grosser Preis der Eifel,10,1,TRUE,laps,59,
-Formula 1 (Hybrid Gen 2),Imola_GP_2018,Gran Premio dell'Emilia Romagna,10,3,TRUE,laps,62,
-Formula 1 (Hybrid Gen 2),Interlagos_GP,Grande Prêmio do Brasil,11,2,TRUE,laps,70,
-Formula 1 (Hybrid Gen 3),Interlagos_GP,Grande Prêmio do Brasil,11,3,TRUE,laps,70,
-Formula 1 (Hybrid Gen 3),Kyalami_2019,South African Grand Prix,2,3,FALSE,laps,67,
-Formula 1 (Hybrid Gen 3),Imola_GP_2018,Gran Premio dell'Emilia Romagna,3,1,FALSE,laps,62,
-Formula 1 (Hybrid Gen 3),Circuit_de_Catalunya_GP,Gran Premio de España,3,3,TRUE,laps,65,
-Formula 1 (Hybrid Gen 3),Hockenheim_GP,Großer Preis von Deutschland,4,3,FALSE,laps,66,
-Formula 1 (Hybrid Gen 3),Azure_Circuit_2021,Grand Prix Automobile de Monaco,5,1,TRUE,laps,78,
-Formula 1 (Hybrid Gen 3),Road_America_RC,Wisconsin Grand Prix,5,3,FALSE,laps,47,
-Formula 1 (Hybrid Gen 3),Cascais,Grande Prémio de Portugal,6,1,FALSE,laps,72,
-Formula 1 (Hybrid Gen 3),Montreal_Modern,Grand Prix du Canada,6,3,TRUE,laps,69,
-Formula 1 (Hybrid Gen 3),Indianapolis_2022_RC,United States Grand Prix,7,1,FALSE,laps,77,
-Formula 1 (Hybrid Gen 3),Silverstone_GP,British Grand Prix,7,3,TRUE,laps,51,
-Formula 1 (Hybrid Gen 3),Hungaroring_GP_2025,Magyar Nagydíj,8,1,FALSE,laps,69,
-Formula 1 (Hybrid Gen 3),Le_Mans_Circuit_Bugatti,Grand Prix de France,8,2,FALSE,laps,72,
-Formula 1 (Hybrid Gen 3),Spielberg_Modern,Großer Preis von Österreich,8,4,TRUE,laps,70,
-Formula 1 (Hybrid Gen 3),Indianapolis_2022_RC,United States Grand Prix,9,1,FALSE,laps,77,
-Formula 1 (Hybrid Gen 3),Spa_Francorchamps_2022,Grand Prix de Belgique,9,3,TRUE,laps,43,
-Formula 1 (Hybrid Gen 3),Jerez_GP2019,Gran Premio de Andalucía,10,1,FALSE,laps,68,
-Formula 1 (Hybrid Gen 3),Monza_2020,Gran Premio d'Italia,10,2,TRUE,laps,52,
-Formula 1 (Hybrid Gen 3),Watkins_Glen_GPIL,United States Grand Prix East,11,1,FALSE,laps,55,
-Formula 1 (Hybrid Gen 3),Nurb_GP_2020,Grosser Preis der Eifel,11,2,FALSE,laps,59,
-Formula 1 (Hybrid Gen 3),Kansai_GP,Japan Grand Prix,12,1,TRUE,laps,52,
+championship_name,track_id,name,month,week_end,mandatory,type,duration,start_time,invitational
+Formula 1 (Hybrid Gen 1),Adelaide_Modern,Australian Grand Prix,3,3,TRUE,laps,95,,FALSE
+Formula 1 (Hybrid Gen 1),Fontana_SCC,United States Grand Prix,4,1,TRUE,laps,68,,FALSE
+Formula 1 (Hybrid Gen 1),Watkins_Glen_GPIL,Watkins Grand Prix,4,2,FALSE,laps,55,,FALSE
+Formula 1 (Hybrid Gen 1),Long_Beach,United States Grand Prix West,4,4,TRUE,laps,96,,FALSE
+Formula 1 (Hybrid Gen 1),Circuit_de_Catalunya_GP,Gran Premio de España,5,2,TRUE,laps,65,,FALSE
+Formula 1 (Hybrid Gen 1),Azure_Circuit_2021,Grand Prix Automobile de Monaco,5,4,TRUE,laps,78,,FALSE
+Formula 1 (Hybrid Gen 1),Road_America_RC,America Grand Prix,6,1,FALSE,laps,47,,FALSE
+Formula 1 (Hybrid Gen 1),Montreal_Modern,Grand Prix du Canada,6,2,TRUE,laps,69,,FALSE
+Formula 1 (Hybrid Gen 1),Buenos_Aires_Circuito_8,Gran Premio de Argentina,6,3,TRUE,laps,92,,FALSE
+Formula 1 (Hybrid Gen 1),Spielberg_Modern,Großer Preis von Österreich,7,1,TRUE,laps,70,,FALSE
+Formula 1 (Hybrid Gen 1),Silverstone_GP,British Grand Prix,7,2,TRUE,laps,51,,FALSE
+Formula 1 (Hybrid Gen 1),Hungaroring_GP_2025,Magyar Nagydíj,7,3,TRUE,laps,69,,FALSE
+Formula 1 (Hybrid Gen 1),Hockenheim_GP,Großer Preis von Deutschland,7,4,FALSE,laps,66,,FALSE
+Formula 1 (Hybrid Gen 1),Spa_Francorchamps_2020,Grand Prix de Belgique,8,4,TRUE,laps,43,,FALSE
+Formula 1 (Hybrid Gen 1),Monza_2020,Gran Premio d'Italia,9,1,TRUE,laps,52,,FALSE
+Formula 1 (Hybrid Gen 1),Cascais_Alternate,Grande Prémio de Portugal,9,2,TRUE,laps,73,,FALSE
+Formula 1 (Hybrid Gen 1),Kyalami_2019,South African Grand Prix,9,4,FALSE,laps,67,,FALSE
+Formula 1 (Hybrid Gen 1),Kansai_GP,Japan Grand Prix,10,1,TRUE,laps,52,,FALSE
+Formula 1 (Hybrid Gen 1),Virginia_Grand,Virginia Grand Prix,10,3,TRUE,laps,45,,FALSE
+Formula 1 (Hybrid Gen 1),Hockenheim_National,Grand Prix of Europe,10,4,TRUE,laps,83,,FALSE
+Formula 1 (Hybrid Gen 1),Interlagos_GP,Grande Prêmio do Brasil,11,2,TRUE,laps,70,,FALSE
+Formula 1 (Hybrid Gen 1),Termas_Rio_Hondo,Gran Premio de Rio Hondo,11,4,TRUE,laps,63,,FALSE
+Formula 1 (Hybrid Gen 2),Adelaide_Modern,Australian Grand Prix,3,2,FALSE,laps,95,,FALSE
+Formula 1 (Hybrid Gen 2),Fontana_SCC,United States Grand Prix,3,4,TRUE,laps,68,,FALSE
+Formula 1 (Hybrid Gen 2),Watkins_Glen_GPIL,Watkins Grand Prix,4,2,FALSE,laps,55,,FALSE
+Formula 1 (Hybrid Gen 2),Buenos_Aires_Circuito_8,Gran Premio de Argentina,4,4,FALSE,laps,92,,FALSE
+Formula 1 (Hybrid Gen 2),Circuit_de_Catalunya_GP,Gran Premio de España,5,2,TRUE,laps,65,,FALSE
+Formula 1 (Hybrid Gen 2),Azure_Circuit_2021,Grand Prix Automobile de Monaco,5,3,TRUE,laps,78,,FALSE
+Formula 1 (Hybrid Gen 2),Istanbul_GP,Turkish Grand Prix,5,4,FALSE,laps,57,,FALSE
+Formula 1 (Hybrid Gen 2),Montreal_Modern,Grand Prix du Canada,6,1,FALSE,laps,69,,FALSE
+Formula 1 (Hybrid Gen 2),Cascais,Grande Prémio de Estoril,6,2,FALSE,laps,73,,FALSE
+Formula 1 (Hybrid Gen 2),Road_America_RC,America Grand Prix,6,3,FALSE,laps,47,,FALSE
+Formula 1 (Hybrid Gen 2),Spielberg_Modern,Großer Preis von Österreich,6,4,TRUE,laps,70,,FALSE
+Formula 1 (Hybrid Gen 2),Silverstone_GP,British Grand Prix,7,2,TRUE,laps,51,,FALSE
+Formula 1 (Hybrid Gen 2),Monza_2020,Gran Premio d'Italia,7,3,TRUE,laps,52,,FALSE
+Formula 1 (Hybrid Gen 2),Hockenheim_GP,Großer Preis von Deutschland,7,4,FALSE,laps,66,,FALSE
+Formula 1 (Hybrid Gen 2),Hungaroring_GP_2025,Magyar Nagydíj,8,1,TRUE,laps,69,,FALSE
+Formula 1 (Hybrid Gen 2),Nurb_GP_2020,Grosser Preis der Eifel,8,3,FALSE,laps,59,,FALSE
+Formula 1 (Hybrid Gen 2),Spa_Francorchamps_2020,Grand Prix de Belgique,8,4,TRUE,laps,43,,FALSE
+Formula 1 (Hybrid Gen 2),Donington_GP,Great Britain Grand Prix,9,1,FALSE,laps,76,,FALSE
+Formula 1 (Hybrid Gen 2),Road_Atlanta,Atlanta Grand Prix,9,2,FALSE,laps,75,,FALSE
+Formula 1 (Hybrid Gen 2),Cascais_Alternate,Grande Prémio de Portugal,9,3,FALSE,laps,73,,FALSE
+Formula 1 (Hybrid Gen 2),Long_Beach,United States Grand Prix West,9,4,TRUE,laps,96,,FALSE
+Formula 1 (Hybrid Gen 2),Kansai_GP,Japan Grand Prix,10,2,FALSE,laps,52,,FALSE
+Formula 1 (Hybrid Gen 2),Kyalami_2019,South African Grand Prix,10,3,FALSE,laps,67,,FALSE
+Formula 1 (Hybrid Gen 2),Imola_GP_2018,Gran Premio dell'Emilia Romagna,10,4,FALSE,laps,62,,FALSE
+Formula 1 (Hybrid Gen 2),Virginia_Grand,Virginia Grand Prix,11,1,FALSE,laps,45,,FALSE
+Formula 1 (Hybrid Gen 2),Interlagos_GP,Grande Prêmio do Brasil,11,2,FALSE,laps,70,,FALSE
+Formula 1 (Hybrid Gen 2),Termas_Rio_Hondo,Gran Premio de Rio Hondo,11,3,FALSE,laps,63,,FALSE
+Formula 1 (Hybrid Gen 2),Hockenheim_National,Grand Prix of Europe,11,4,TRUE,laps,83,,FALSE
+Formula 1 (Hybrid Gen 2),Snetterton_300,Snetterton Grand Prix,12,1,FALSE,laps,64,,FALSE
+Formula 1 (Hybrid Gen 3),Kyalami_2019,South African Grand Prix,2,3,FALSE,laps,67,,FALSE
+Formula 1 (Hybrid Gen 3),Sebring,Sebring Grand Prix,3,1,FALSE,laps,52,,FALSE
+Formula 1 (Hybrid Gen 3),Snetterton_300,Great Britain Grand Prix,3,3,FALSE,laps,64,,FALSE
+Formula 1 (Hybrid Gen 3),Adelaide_Modern,Australian Grand Prix,3,4,FALSE,laps,95,,FALSE
+Formula 1 (Hybrid Gen 3),Buenos_Aires_Circuito_8,Gran Premio de Argentina,4,1,FALSE,laps,92,,FALSE
+Formula 1 (Hybrid Gen 3),Imola_GP_2018,Gran Premio dell'Emilia Romagna,4,2,FALSE,laps,62,,FALSE
+Formula 1 (Hybrid Gen 3),Hockenheim_GP,Großer Preis von Deutschland,4,3,FALSE,laps,66,,FALSE
+Formula 1 (Hybrid Gen 3),Long_Beach,United States Grand Prix West,5,1,FALSE,laps,96,,FALSE
+Formula 1 (Hybrid Gen 3),Circuit_de_Catalunya_GP,Gran Premio de España,5,2,FALSE,laps,65,,FALSE
+Formula 1 (Hybrid Gen 3),Road_America_RC,Wisconsin Grand Prix,5,3,FALSE,laps,47,,FALSE
+Formula 1 (Hybrid Gen 3),Azure_Circuit_2021,Grand Prix Automobile de Monaco,5,4,TRUE,laps,78,,FALSE
+Formula 1 (Hybrid Gen 3),Cascais,Grande Prémio de Portugal,6,1,FALSE,laps,72,,FALSE
+Formula 1 (Hybrid Gen 3),Cascais_Alternate,Grande Prémio de Estoril,6,2,FALSE,laps,73,,FALSE
+Formula 1 (Hybrid Gen 3),Montreal_Modern,Grand Prix du Canada,6,3,FALSE,laps,69,,FALSE
+Formula 1 (Hybrid Gen 3),Indianapolis_2022_RC,United States Grand Prix,6,4,FALSE,laps,77,,FALSE
+Formula 1 (Hybrid Gen 3),Silverstone_GP,British Grand Prix,7,1,FALSE,laps,51,,FALSE
+Formula 1 (Hybrid Gen 3),Spielberg_Modern,Großer Preis von Österreich,7,2,FALSE,laps,70,,FALSE
+Formula 1 (Hybrid Gen 3),Virginia_Grand,Virginia Grand Prix,7,3,FALSE,laps,45,,FALSE
+Formula 1 (Hybrid Gen 3),Hungaroring_GP_2025,Magyar Nagydíj,7,4,FALSE,laps,69,,FALSE
+Formula 1 (Hybrid Gen 3),Jerez_GP2019,Gran Premio de Andalucía,8,1,FALSE,laps,68,,FALSE
+Formula 1 (Hybrid Gen 3),Le_Mans_Circuit_Bugatti,Grand Prix de France,8,2,FALSE,laps,72,,FALSE
+Formula 1 (Hybrid Gen 3),Donington_GP,Donington Grand Prix,8,3,FALSE,laps,76,,FALSE
+Formula 1 (Hybrid Gen 3),Spa_Francorchamps_2022,Grand Prix de Belgique,8,4,FALSE,laps,43,,FALSE
+Formula 1 (Hybrid Gen 3),Circuit_de_Catalunya_NATL_NC,Gran Premio de Catalunya,9,2,FALSE,laps,100,,FALSE
+Formula 1 (Hybrid Gen 3),Monza_2020,Gran Premio d'Italia,9,3,FALSE,laps,52,,FALSE
+Formula 1 (Hybrid Gen 3),Hockenheim_National,Grand Prix of Europe,9,4,FALSE,laps,83,,FALSE
+Formula 1 (Hybrid Gen 3),Termas_Rio_Hondo,Gran Premio de Rio Hondo,10,1,FALSE,laps,63,,FALSE
+Formula 1 (Hybrid Gen 3),Kansai_GP,Japan Grand Prix,10,2,FALSE,laps,52,,FALSE
+Formula 1 (Hybrid Gen 3),OultonPark_Classic,Oulton Grand Prix,10,3,FALSE,laps,71,,FALSE
+Formula 1 (Hybrid Gen 3),Road_Atlanta,Atlanta Grand Prix,10,4,FALSE,laps,75,,FALSE
+Formula 1 (Hybrid Gen 3),Watkins_Glen_GPIL,United States Grand Prix East,11,1,FALSE,laps,55,,FALSE
+Formula 1 (Hybrid Gen 3),Daytona_Road_Course,Daytona Grand Prix,11,2,FALSE,laps,76,,FALSE
+Formula 1 (Hybrid Gen 3),Nurb_GP_2020,Grosser Preis der Eifel,11,3,FALSE,laps,59,,FALSE
+Formula 1 (Hybrid Gen 3),Interlagos_GP,Grande Prêmio do Brasil,12,2,FALSE,laps,70,,FALSE
+Formula 1 (V10 Gen 3),Adelaide_Modern,Australian Grand Prix,3,1,TRUE,laps,95,,FALSE
+Formula 1 (V10 Gen 3),Kyalami_2019,South African Grand Prix,3,3,TRUE,laps,67,,FALSE
+Formula 1 (V10 Gen 3),Fontana_SCC,Fontana Grand Prix,4,1,TRUE,laps,68,,FALSE
+Formula 1 (V10 Gen 3),Imola_GP_2005,Gran Premio di San Marino,4,3,TRUE,laps,61,,FALSE
+Formula 1 (V10 Gen 3),Circuit_de_Catalunya_GP,Gran Premio de España,5,1,TRUE,laps,65,,FALSE
+Formula 1 (V10 Gen 3),Azure_Circuit_2021,Grand Prix de Monaco,5,3,TRUE,laps,90,,FALSE
+Formula 1 (V10 Gen 3),Nurb_GP_2020,Grand Prix of Europe,5,4,TRUE,laps,59,,FALSE
+Formula 1 (V10 Gen 3),Montreal_Modern,Grand Prix du Canada,6,2,TRUE,laps,69,,FALSE
+Formula 1 (V10 Gen 3),Indianapolis_2001_RC,United States Grand Prix,6,3,TRUE,laps,77,,FALSE
+Formula 1 (V10 Gen 3),OultonPark_Classic,Great Britain Grand Prix,7,1,TRUE,laps,71,,FALSE
+Formula 1 (V10 Gen 3),Silverstone_2001,British Grand Prix,7,2,TRUE,laps,59,,FALSE
+Formula 1 (V10 Gen 3),Hockenheim_GP,Großer Preis von Deutschland,7,3,TRUE,laps,66,,FALSE
+Formula 1 (V10 Gen 3),Hungaroring_GP_2025,Magyar Nagydij,7,4,TRUE,laps,69,,FALSE
+Formula 1 (V10 Gen 3),Istanbul_GP,Turkish Grand Prix,8,3,TRUE,laps,57,,FALSE
+Formula 1 (V10 Gen 3),Monza_2005,Gran Premio d'Italia,9,1,TRUE,laps,52,,FALSE
+Formula 1 (V10 Gen 3),Spa_Francorchamps_2005,Belgian Grand Prix,9,2,TRUE,laps,44,,FALSE
+Formula 1 (V10 Gen 3),Interlagos_GP,Grande Prêmio do Brasil,9,4,TRUE,laps,70,,FALSE
+Formula 1 (V10 Gen 3),Kansai_GP,Japanese Grand Prix,10,1,TRUE,laps,52,,FALSE
+Formula 1 (V10 Gen 3),Watkins_Glen_GPIL,Watkins Grand Prix,10,2,TRUE,laps,55,,FALSE
+Formula 1 (V8 Gen 1),Fontana_SCC,Fontana Grand Prix,3,2,TRUE,laps,68,,FALSE
+Formula 1 (V8 Gen 1),Kyalami_2019,South African Grand Prix,3,3,TRUE,laps,68,,FALSE
+Formula 1 (V8 Gen 1),Adelaide_Modern,Australian Grand Prix,3,4,TRUE,laps,95,,FALSE
+Formula 1 (V8 Gen 1),Imola_GP_2005,Gran Premio di San Marino,4,3,FALSE,laps,61,,FALSE
+Formula 1 (V8 Gen 1),Nurb_GP_2020,Grand Prix of Europe,5,1,TRUE,laps,59,,FALSE
+Formula 1 (V8 Gen 1),Circuit_de_Catalunya_GP,Gran Premio de España,5,2,TRUE,laps,65,,FALSE
+Formula 1 (V8 Gen 1),Azure_Circuit_2021,Grand Prix de Monaco,5,4,TRUE,laps,90,,FALSE
+Formula 1 (V8 Gen 1),Silverstone_2001,British Grand Prix,6,1,TRUE,laps,59,,FALSE
+Formula 1 (V8 Gen 1),Montreal_Modern,Grand Prix du Canada,6,3,TRUE,laps,69,,FALSE
+Formula 1 (V8 Gen 1),Indianapolis_2001_RC,United States Grand Prix,6,4,TRUE,laps,77,,FALSE
+Formula 1 (V8 Gen 1),OultonPark_Classic,Great Britain Grand Prix,7,2,TRUE,laps,71,,FALSE
+Formula 1 (V8 Gen 1),Le_Mans_Circuit_Bugatti,Grand Prix de France,7,3,FALSE,laps,73,,FALSE
+Formula 1 (V8 Gen 1),Hockenheim_GP,Grosser Preis von Deutschland,7,4,FALSE,laps,66,,FALSE
+Formula 1 (V8 Gen 1),Hungaroring_GP_2025,Magyar Nagydíj,8,1,TRUE,laps,69,,FALSE
+Formula 1 (V8 Gen 1),Istanbul_GP,Turkish Grand Prix,8,4,TRUE,laps,57,,FALSE
+Formula 1 (V8 Gen 1),Monza_2005,Gran Premio d'Italia,9,1,TRUE,laps,52,,FALSE
+Formula 1 (V8 Gen 1),Spa_Francorchamps_2005,Belgian Grand Prix,9,2,FALSE,laps,44,,FALSE
+Formula 1 (V8 Gen 1),Watkins_Glen_GPIL,Watkins Grand Prix,9,4,TRUE,laps,55,,FALSE
+Formula 1 (V8 Gen 1),Kansai_GP,Japanese Grand Prix,10,1,FALSE,laps,52,,FALSE
+Formula 1 (V8 Gen 1),Interlagos_GP,Grande Prêmio do Brasil,10,3,TRUE,laps,70,,FALSE
+Formula 1 (V8 Gen 2),Adelaide_Modern,Australian Grand Prix,3,2,TRUE,laps,95,,FALSE
+Formula 1 (V8 Gen 2),Kyalami_2019,South African Grand Prix,3,3,TRUE,laps,67,,FALSE
+Formula 1 (V8 Gen 2),Fontana_SCC,United States Grand Prix,4,1,TRUE,laps,68,,FALSE
+Formula 1 (V8 Gen 2),Circuit_de_Catalunya_GP,Gran Premio de España,4,3,TRUE,laps,65,,FALSE
+Formula 1 (V8 Gen 2),Istanbul_GP,Turkish Grand Prix,5,2,TRUE,laps,57,,FALSE
+Formula 1 (V8 Gen 2),Azure_Circuit_2021,Grand Prix de Monaco,5,3,TRUE,laps,90,,FALSE
+Formula 1 (V8 Gen 2),Montreal_Modern,Grand Prix du Canada,6,1,FALSE,laps,69,,FALSE
+Formula 1 (V8 Gen 2),OultonPark_Classic,Great Britain Grand Prix,6,3,FALSE,laps,71,,FALSE
+Formula 1 (V8 Gen 2),Silverstone_2001,British Grand Prix,7,1,TRUE,laps,59,,FALSE
+Formula 1 (V8 Gen 2),Nurb_GP_2020,Großer Preis von Deutschland,7,2,FALSE,laps,59,,FALSE
+Formula 1 (V8 Gen 2),Hockenheim_GP,Grand Prix of Europe,7,3,FALSE,laps,66,,FALSE
+Formula 1 (V8 Gen 2),Hungaroring_GP_2025,Magyar Nagydíj,8,1,TRUE,laps,69,,FALSE
+Formula 1 (V8 Gen 2),Long_Beach,United States Grand Prix West,8,3,TRUE,laps,96,,FALSE
+Formula 1 (V8 Gen 2),Spa_Francorchamps_2020,Belgian Grand Prix,9,1,TRUE,laps,43,,FALSE
+Formula 1 (V8 Gen 2),Monza_2020,Gran Premio d'Italia,9,2,TRUE,laps,52,,FALSE
+Formula 1 (V8 Gen 2),Buenos_Aires_Circuito_8,Gran Premio de Argentina,9,4,TRUE,laps,92,,FALSE
+Formula 1 (V8 Gen 2),Kansai_GP,Japanese Grand Prix,10,1,FALSE,laps,52,,FALSE
+Formula 1 (V8 Gen 2),Le_Mans_Circuit_Bugatti,Grand Prix de France,10,2,FALSE,laps,73,,FALSE
+Formula 1 (V8 Gen 2),Watkins_Glen_GPIL,Watkins Grand Prix,10,3,TRUE,laps,55,,FALSE
+Formula 1 (V8 Gen 2),Interlagos_GP,Grande Prêmio do Brasil,10,4,TRUE,laps,70,,FALSE
+Formula 1 (V8 Gen 2),Jerez_GP2019,Gran Premio de Jerez,11,1,FALSE,laps,69,,FALSE
+Formula 1 (V8 Gen 3),Fontana_SCC,United States Grand Prix,3,2,FALSE,laps,68,,FALSE
+Formula 1 (V8 Gen 3),Adelaide_Modern,Australian Grand Prix,3,4,TRUE,laps,95,,FALSE
+Formula 1 (V8 Gen 3),Kyalami_2019,South African Grand Prix,4,1,TRUE,laps,67,,FALSE
+Formula 1 (V8 Gen 3),Watkins_Glen_GPIL,Watkins Grand Prix,4,2,TRUE,laps,55,,FALSE
+Formula 1 (V8 Gen 3),Circuit_de_Catalunya_GP,Gran Premio de España,5,1,TRUE,laps,65,,FALSE
+Formula 1 (V8 Gen 3),Azure_Circuit_2021,Grand Prix Automobile de Monaco,5,2,TRUE,laps,78,,FALSE
+Formula 1 (V8 Gen 3),Istanbul_GP,Turkish Grand Prix,5,4,FALSE,laps,57,,FALSE
+Formula 1 (V8 Gen 3),Montreal_Modern,Grand Prix du Canada,6,2,TRUE,laps,69,,FALSE
+Formula 1 (V8 Gen 3),Spielberg_Modern,Großer Preis von Österreich,6,3,FALSE,laps,70,,FALSE
+Formula 1 (V8 Gen 3),Long_Beach,United States Grand Prix West,6,4,FALSE,laps,96,,FALSE
+Formula 1 (V8 Gen 3),Silverstone_GP,British Grand Prix,7,2,TRUE,laps,51,,FALSE
+Formula 1 (V8 Gen 3),Nurb_GP_2020,Großer Preis von Luxemburg,7,3,FALSE,laps,59,,FALSE
+Formula 1 (V8 Gen 3),Hungaroring_GP_2025,Magyar Nagydíj,7,4,TRUE,laps,69,,FALSE
+Formula 1 (V8 Gen 3),Hockenheim_GP,Großer Preis von Deutschland,8,2,FALSE,laps,66,,FALSE
+Formula 1 (V8 Gen 3),Spa_Francorchamps_2020,Grand Prix de Belgique,8,4,TRUE,laps,43,,FALSE
+Formula 1 (V8 Gen 3),Monza_2020,Gran Premio d'Italia,9,2,TRUE,laps,52,,FALSE
+Formula 1 (V8 Gen 3),Road_America_RC,America Grand Prix,9,3,FALSE,laps,47,,FALSE
+Formula 1 (V8 Gen 3),Buenos_Aires_Circuito_8,Gran Premio de Argentina,9,4,TRUE,laps,92,,FALSE
+Formula 1 (V8 Gen 3),Kansai_GP,Japan Grand Prix,10,1,TRUE,laps,52,,FALSE
+Formula 1 (V8 Gen 3),Snetterton_200,Great Britain Grand Prix,10,2,FALSE,laps,95,,FALSE
+Formula 1 (V8 Gen 3),Jerez_GP2019,Gran Premio de Jerez,10,3,FALSE,laps,69,,FALSE
+Formula 1 (V8 Gen 3),Hockenheim_National,Grand Prix of Europe,10,4,FALSE,laps,83,,FALSE
+Formula 1 (V8 Gen 3),Interlagos_GP,Grande Prêmio do Brasil,11,1,TRUE,laps,70,,FALSE
+Formula 1 (V8 Gen 3),Termas_Rio_Hondo,Gran Premio de Rio Hondo,11,2,TRUE,laps,63,,FALSE
+Formula 1 (V8 Gen 3),Virginia_Grand,Virginia Grand Prix,11,3,FALSE,laps,45,,FALSE
